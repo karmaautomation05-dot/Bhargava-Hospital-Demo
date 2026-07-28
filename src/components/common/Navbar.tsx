@@ -101,7 +101,7 @@ const Navbar = () => {
       )}>
         <div className="max-w-[90rem] mx-auto px-4 sm:px-6 lg:px-6 flex items-center h-14 lg:h-[72px] xl:h-[76px]">
           {/* Logo */}
-          <Link to="/" className="flex items-center group shrink-0">
+          <Link to="/" className="flex items-center group shrink-0 mr-6 lg:mr-12 xl:mr-16">
             <div className="bg-white flex items-center justify-center group-hover:scale-105 transition-transform duration-500">
               <img src={fullLogo} alt="Bhargava Medical & Trauma Center" className="h-8 sm:h-9 lg:h-10 w-auto object-contain" />
             </div>
@@ -109,29 +109,29 @@ const Navbar = () => {
 
           {/* Nav Items */}
           <div className="hidden lg:flex items-center justify-center flex-1 min-w-0">
-            <div className="flex items-center gap-0 xl:gap-1">
+            <div className="flex items-center gap-0.5 lg:gap-1">
               {navLinks.map((link) => (
                 <div
                   key={link.name}
-                  className="relative shrink-0"
+                  className="relative"
                   onMouseEnter={() => link.megaMenu && setActiveMegaMenu(link.name)}
                   onMouseLeave={() => setActiveMegaMenu(null)}
                 >
                   {link.megaMenu ? (
                     <button
                       className={cn(
-                        "px-2 xl:px-2.5 py-1.5 xl:py-2 rounded-lg font-bold text-[11px] lg:text-[12px] xl:text-[13px] tracking-wide transition-all duration-300 flex items-center gap-1 whitespace-nowrap cursor-pointer",
+                        "px-2 xl:px-2.5 py-1.5 xl:py-1.5 rounded-lg font-bold text-[10px] lg:text-[11px] xl:text-[12px] tracking-wide transition-all duration-300 flex items-center gap-0.5 whitespace-nowrap cursor-pointer",
                         "text-medical-navy/70 hover:text-medical-navy hover:bg-medical-navy/[0.06]"
                       )}
                     >
                       {link.name}
-                      <ChevronDown size={13} className="opacity-40" />
+                      <ChevronDown size={11} className="opacity-40" />
                     </button>
                   ) : (
                     <Link
                       to={link.path}
                       className={cn(
-                        "px-2 xl:px-2.5 py-1.5 xl:py-2 rounded-lg font-bold text-[11px] lg:text-[12px] xl:text-[13px] tracking-wide transition-all duration-300 flex items-center gap-1 whitespace-nowrap",
+                        "px-2 xl:px-2.5 py-1.5 xl:py-1.5 rounded-lg font-bold text-[10px] lg:text-[11px] xl:text-[12px] tracking-wide transition-all duration-300 flex items-center gap-0.5 whitespace-nowrap",
                         location.pathname === link.path
                           ? "text-medical-royal bg-medical-royal/10"
                           : "text-medical-navy/70 hover:text-medical-navy hover:bg-medical-navy/[0.06]"
@@ -218,13 +218,13 @@ const Navbar = () => {
 
           {/* NABH Logo */}
           <div className="hidden lg:flex items-center shrink-0 ml-2">
-            <div className="flex items-center gap-3">
-              <div className="w-10 h-10 lg:w-11 lg:h-11 xl:w-12 xl:h-12 rounded-full flex items-center justify-center shrink-0 p-2">
+            <div className="flex items-center gap-2.5 p-1.5 pr-3 rounded-full bg-medical-navy/[0.04] border border-medical-border/40">
+              <div className="w-9 h-9 lg:w-10 lg:h-10 rounded-full bg-medical-navy/[0.06] flex items-center justify-center shrink-0 p-1.5">
                 <img src={nabhLogo} alt="NABH Accredited" className="w-full h-full object-contain" />
               </div>
               <div className="flex flex-col leading-none">
-                <span className="text-[10px] lg:text-[11px] xl:text-[12px] font-bold text-medical-navy tracking-wide">NABH Accredited</span>
-                <span className="text-[8px] lg:text-[9px] xl:text-[10px] text-medical-navy/70">Since 2018</span>
+                <span className="text-[8px] lg:text-[9px] xl:text-[10px] font-bold text-medical-navy tracking-wide">NABH Accredited</span>
+                <span className="text-[7px] lg:text-[8px] xl:text-[9px] text-medical-navy/50 font-medium">Since 2018</span>
               </div>
             </div>
           </div>
