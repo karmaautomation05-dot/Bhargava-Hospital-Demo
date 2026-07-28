@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Phone, Bot, X, MessageSquare } from 'lucide-react';
+import { Phone, Bot, X, MessageSquare, Calendar } from 'lucide-react';
 import { FaWhatsapp } from 'react-icons/fa';
 import { motion, AnimatePresence } from 'framer-motion';
 
@@ -20,6 +20,15 @@ const Chatbot: React.FC = () => {
               transition={{ duration: 0.2 }}
               className="flex flex-col gap-4 mb-2 mr-2"
             >
+              <motion.a
+                whileHover={{ scale: 1.1 }}
+                whileTap={{ scale: 0.9 }}
+                href="/appointment"
+                className="w-14 h-14 bg-medical-royal text-white rounded-full flex items-center justify-center shadow-[0_10px_30px_rgba(15,40,89,0.5)]"
+                title="Book Consult"
+              >
+                <Calendar size={24} />
+              </motion.a>
               <motion.a
                 whileHover={{ scale: 1.1 }}
                 whileTap={{ scale: 0.9 }}
@@ -67,10 +76,10 @@ const Chatbot: React.FC = () => {
           </div>
           <div className="flex flex-col items-start justify-center leading-none">
             <span className="text-[9px] lg:text-[10px] text-white/60 font-bold tracking-[0.15em] uppercase mb-1 lg:mb-1.5">
-              Need Help?
+              Book Consult &
             </span>
             <span className="text-sm lg:text-base font-bold text-white tracking-wide">
-              {isMenuOpen ? "Close Menu" : "Contact Us"}
+              {isMenuOpen ? "Close Menu" : "Need Help"}
             </span>
           </div>
         </motion.button>

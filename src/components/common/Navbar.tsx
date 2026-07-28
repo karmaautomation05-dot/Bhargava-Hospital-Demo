@@ -1,8 +1,9 @@
 import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Menu, X, Phone, Calendar, ChevronDown } from 'lucide-react';
+import { Menu, X, Phone, ChevronDown, Headphones } from 'lucide-react';
 import fullLogo from '../../assets/logo/full-logo.png';
+import nabhLogo from '../../assets/nabh-logo.png';
 
 // Manual cn replacement to avoid any issues with the utility
 const cn = (...classes: (string | boolean | undefined | null)[]) => classes.filter(Boolean).join(' ');
@@ -24,6 +25,7 @@ interface NavLink {
   megaMenu?: MegaMenuSection[];
   dropdownRight?: boolean;
   vertical?: boolean;
+  compact?: boolean;
 }
 
 const Navbar = () => {
@@ -78,6 +80,15 @@ const Navbar = () => {
     },
     { name: 'Blogs', path: '/blogs' },
     { name: 'News & Events', path: '/news-events' },
+    {
+      name: 'Need Help',
+      path: '#',
+      dropdownRight: true,
+      compact: true,
+      megaMenu: [
+        { title: 'Need Help', items: ['Emergency: +91-7309038872', 'Ambulance: +91-7309038872'], path: '#' }
+      ]
+    },
   ];
 
   return (
@@ -145,7 +156,7 @@ const Navbar = () => {
                         exit={{ opacity: 0, y: 15 }}
                         className={cn(
                           "absolute top-full mt-6 bg-white backdrop-blur-2xl border border-medical-border/60 shadow-luxury rounded-[2rem] p-6 lg:p-8 xl:p-10",
-                          link.vertical ? "w-[280px] lg:w-[300px] xl:w-[320px]" : "w-[420px] lg:w-[480px] xl:w-[520px] grid grid-cols-2 gap-6 lg:gap-8 xl:gap-12",
+                          link.vertical ? "w-[280px] lg:w-[300px] xl:w-[320px]" : link.compact ? "w-[220px] lg:w-[240px] xl:w-[260px] grid grid-cols-1 gap-4" : "w-[420px] lg:w-[480px] xl:w-[520px] grid grid-cols-2 gap-6 lg:gap-8 xl:gap-12",
                           link.dropdownRight ? 'right-0' : 'left-0'
                         )}
                       >
@@ -205,12 +216,12 @@ const Navbar = () => {
             </div>
           </div>
 
-          {/* Button */}
-          <div className="hidden lg:flex items-center shrink-0">
-            <Link to="/appointment" className="btn-primary whitespace-nowrap !px-3.5 !py-2 !text-[12px] lg:!text-[13px] xl:!text-[14px] !rounded-lg">
-              <Calendar size={14} />
-              Book Consult
-            </Link>
+          {/* NABH Logo */}
+          <div className="hidden lg:flex items-center shrink-0 ml-2">
+            <div className="flex items-center gap-1.5">
+              <img src={nabhLogo} alt="NABH Accredited" className="h-8 lg:h-9 xl:h-10 w-auto object-contain" />
+              <span className="text-[8px] lg:text-[9px] xl:text-[10px] font-bold text-medical-navy/60 tracking-wider uppercase leading-none whitespace-nowrap">Since 2018</span>
+            </div>
           </div>
 
           {/* Mobile Menu Toggle */}
