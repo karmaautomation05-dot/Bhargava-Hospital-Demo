@@ -218,9 +218,14 @@ const Navbar = () => {
 
           {/* NABH Logo */}
           <div className="hidden lg:flex items-center shrink-0 ml-2">
-            <div className="flex items-center gap-1.5">
-              <img src={nabhLogo} alt="NABH Accredited" className="h-8 lg:h-9 xl:h-10 w-auto object-contain" />
-              <span className="text-[8px] lg:text-[9px] xl:text-[10px] font-bold text-medical-navy/60 tracking-wider uppercase leading-none whitespace-nowrap">Since 2018</span>
+            <div className="flex items-center gap-3">
+              <div className="w-10 h-10 lg:w-11 lg:h-11 xl:w-12 xl:h-12 rounded-full flex items-center justify-center shrink-0 p-2">
+                <img src={nabhLogo} alt="NABH Accredited" className="w-full h-full object-contain" />
+              </div>
+              <div className="flex flex-col leading-none">
+                <span className="text-[10px] lg:text-[11px] xl:text-[12px] font-bold text-medical-navy tracking-wide">NABH Accredited</span>
+                <span className="text-[8px] lg:text-[9px] xl:text-[10px] text-medical-navy/70">Since 2018</span>
+              </div>
             </div>
           </div>
 
