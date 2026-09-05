@@ -48,6 +48,7 @@ const Navbar = () => {
   }, [location]);
 
   const navLinks: NavLink[] = [
+    { name: 'About Us', path: '/about' },
     { 
       name: 'Specialties', 
       path: '/doctors',
@@ -59,7 +60,6 @@ const Navbar = () => {
     },
     { name: 'Dr. Priyanka Bhargava', path: '/doctor/dr-priyanka-bhargava' },
     { name: 'Dr. Gaurav Bhargava', path: '/doctor/dr-gaurav-bhargava' },
-    { name: 'About Us', path: '/about' },
     { 
       name: 'Services & Facilities', 
       path: '/services',
