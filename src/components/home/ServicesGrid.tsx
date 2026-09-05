@@ -89,11 +89,11 @@ const ServicesGrid = () => {
               transition={{ delay: index * 0.1 }}
               className="premium-card group relative overflow-hidden bg-white"
             >
-              <div className="p-12 relative z-10 h-full flex flex-col">
+              <div className="p-12 relative z-10 h-full flex flex-col transition-transform duration-500 group-hover:scale-[1.04]">
                 <div className="w-16 h-16 rounded-2xl bg-medical-bg flex items-center justify-center text-medical-royal mb-10 group-hover:bg-medical-royal group-hover:text-white group-hover:shadow-sm transition-all duration-500 border border-medical-border">
                   <service.icon size={32} />
                 </div>
-                <h3 className="text-2xl font-serif font-bold text-medical-navy mb-6 group-hover:text-white transition-colors">
+                <h3 className="text-2xl font-serif font-bold text-medical-navy mb-6">
                   {service.title}
                 </h3>
                 <p className="text-medical-muted leading-relaxed mb-10 text-[15px] flex-grow font-medium">

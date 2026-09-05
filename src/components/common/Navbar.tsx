@@ -49,17 +49,16 @@ const Navbar = () => {
 
   const navLinks: NavLink[] = [
     { name: 'About Us', path: '/about' },
+    { name: 'Dr. Priyanka Bhargava', path: '/doctor/dr-priyanka-bhargava' },
+    { name: 'Dr. Gaurav Bhargava', path: '/doctor/dr-gaurav-bhargava' },
     { 
       name: 'Specialties', 
       path: '/doctors',
       vertical: true,
       megaMenu: [
-        { title: 'Specialty Clinics', items: [], path: '/doctors' },
-        { title: 'View All Specialists', items: [], path: '/specialists' }
+        { title: 'Specialty Clinics', items: [], path: '/doctors' }
       ]
     },
-    { name: 'Dr. Priyanka Bhargava', path: '/doctor/dr-priyanka-bhargava' },
-    { name: 'Dr. Gaurav Bhargava', path: '/doctor/dr-gaurav-bhargava' },
     { 
       name: 'Services & Facilities', 
       path: '/services',

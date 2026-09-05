@@ -6,7 +6,7 @@ import Testimonials from '../components/home/Testimonials';
 import BlogsSection from '../components/home/BlogsSection';
 import GoogleReviews from '../components/home/GoogleReviews';
 import { motion } from 'framer-motion';
-import { Clock, Award, ArrowRight, Stethoscope, Heart, Calendar, Phone, Activity, GraduationCap } from 'lucide-react';
+import { Clock, Award, ArrowRight, Stethoscope, Heart, Phone, Activity, GraduationCap } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 // Import images
@@ -168,10 +168,6 @@ const Home = () => {
 
                   {/* Availability */}
                   <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-1.5 w-full mb-7 px-5 py-3.5 rounded-xl bg-white border border-[#CBD5E1] shadow-sm">
-                    <div className="flex items-center gap-1.5">
-                      <Calendar size={13} className="text-[#2563EB] shrink-0" />
-                      <span className="text-[12px] font-medium text-[#475569] whitespace-nowrap">Mon – Sat</span>
-                    </div>
                     <div className="flex items-center gap-1.5">
                       <Clock size={13} className="text-[#2563EB] shrink-0" />
                       <span className="text-[12px] font-medium text-[#475569] whitespace-nowrap">OPD: {doctor.opdTiming}</span>

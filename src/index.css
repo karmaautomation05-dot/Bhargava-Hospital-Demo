@@ -84,3 +84,9 @@
   -ms-overflow-style: none;
   scrollbar-width: none;
 }
+
+/* Auto vertical scroll (services list) */
+.auto-scroll-mask {
+  -webkit-mask-image: linear-gradient(to bottom, transparent, black 4%, black 96%, transparent);
+  mask-image: linear-gradient(to bottom, transparent, black 4%, black 96%, transparent);
+}
