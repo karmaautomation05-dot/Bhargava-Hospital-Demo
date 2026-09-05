@@ -53,11 +53,7 @@ const Navbar = () => {
     { name: 'Dr. Gaurav Bhargava', path: '/doctor/dr-gaurav-bhargava' },
     { 
       name: 'Specialties', 
-      path: '/doctors',
-      vertical: true,
-      megaMenu: [
-        { title: 'Specialty Clinics', items: [], path: '/doctors' }
-      ]
+      path: '/doctors'
     },
     { 
       name: 'Services & Facilities', 
