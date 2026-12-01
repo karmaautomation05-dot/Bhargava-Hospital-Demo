@@ -148,10 +148,10 @@ const NewsEvents = () => {
                 Follow us on our social media platforms to get real-time updates about our upcoming health camps and events.
               </p>
               <div className="flex flex-col sm:flex-row justify-center gap-6">
-                <a href="https://www.facebook.com/bmtc.knp" target="_blank" rel="noreferrer" className="btn-primary !px-10 !py-5">
+                <a href="https://www.facebook.com/bmtc.knp" target="_blank" rel="noopener noreferrer" className="btn-primary !px-10 !py-5">
                   Follow on Facebook
                 </a>
-                <a href="https://www.instagram.com/bmtc.knp/" target="_blank" rel="noreferrer" className="bg-white/10 hover:bg-white/20 text-white px-10 py-5 rounded-full font-bold backdrop-blur-md transition-all">
+                <a href="https://www.instagram.com/bmtc.knp/" target="_blank" rel="noopener noreferrer" className="bg-white/10 hover:bg-white/20 text-white px-10 py-5 rounded-full font-bold backdrop-blur-md transition-all">
                   Follow on Instagram
                 </a>
               </div>

@@ -13,13 +13,22 @@ const Appointment = () => {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    
+
+    const name = formData.name.trim();
+    const phone = formData.phone.trim();
+    const specialty = formData.specialty.trim();
+    const notes = formData.notes.trim();
+
+    if (!name || !phone || !specialty) {
+      return;
+    }
+
     // Construct WhatsApp message
-    const message = `*New Appointment Request*\n\n*Name:* ${formData.name}\n*Phone:* ${formData.phone}\n*Specialty:* ${formData.specialty}\n*Additional Notes:* ${formData.notes || 'None'}`;
+    const message = `*New Appointment Request*\n\n*Name:* ${name}\n*Phone:* ${phone}\n*Specialty:* ${specialty}\n*Additional Notes:* ${notes || 'None'}`;
     const encodedMessage = encodeURIComponent(message);
-    
-    // Open WhatsApp
-    window.open(`https://wa.me/917309038868?text=${encodedMessage}`, '_blank');
+
+    // Open WhatsApp safely without exposing window.opener
+    window.open(`https://wa.me/917309038868?text=${encodedMessage}`, '_blank', 'noopener,noreferrer');
   };
 
   return (
@@ -76,6 +85,7 @@ const Appointment = () => {
                     <input 
                       type="text" 
                       required
+                      maxLength={100}
                       value={formData.name}
                       onChange={(e) => setFormData({...formData, name: e.target.value})}
                       placeholder="e.g. Rahul Sharma" 
@@ -90,6 +100,8 @@ const Appointment = () => {
                     <input 
                       type="tel" 
                       required
+                      maxLength={20}
+                      pattern="[+0-9\s\-()]{7,20}"
                       value={formData.phone}
                       onChange={(e) => setFormData({...formData, phone: e.target.value})}
                       placeholder="+91" 

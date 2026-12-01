@@ -133,6 +133,7 @@ const Chatbot: React.FC = () => {
               borderRadius: '2rem',
             }}
             allow="microphone"
+            referrerPolicy="strict-origin-when-cross-origin"
             title="Bhargava Hospital AI Assistant"
           ></iframe>
         )}
