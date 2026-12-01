@@ -1,9 +1,11 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, lazy, Suspense } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Menu, X, Phone, ChevronDown, Headphones } from 'lucide-react';
+import { Menu, X, Phone, ChevronDown, Search } from 'lucide-react';
 import fullLogo from '../../assets/logo/full-logo.png';
 import nabhLogo from '../../assets/nabh-logo.png';
+
+const SiteSearch = lazy(() => import('./SiteSearch'));
 
 // Manual cn replacement to avoid any issues with the utility
 const cn = (...classes: (string | boolean | undefined | null)[]) => classes.filter(Boolean).join(' ');
@@ -33,7 +35,19 @@ const Navbar = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [activeMegaMenu, setActiveMegaMenu] = useState<string | null>(null);
   const [expandedMobileMenu, setExpandedMobileMenu] = useState<string | null>(null);
+  const [isSearchOpen, setIsSearchOpen] = useState(false);
   const location = useLocation();
+
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        setIsSearchOpen((prev) => !prev);
+      }
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, []);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -211,8 +225,18 @@ const Navbar = () => {
             </div>
           </div>
 
-          {/* NABH Logo */}
-          <div className="hidden lg:flex items-center shrink-0 ml-2">
+          {/* Website Search & NABH Logo */}
+          <div className="hidden lg:flex items-center shrink-0 ml-2 gap-2">
+            <button
+              type="button"
+              onClick={() => setIsSearchOpen(true)}
+              aria-label="Search website"
+              title="Search website (Ctrl+K)"
+              className="flex items-center gap-2 px-3 py-2 rounded-full bg-medical-navy/[0.04] hover:bg-medical-royal/10 border border-medical-border/50 text-medical-navy/80 hover:text-medical-royal transition-colors text-xs font-semibold cursor-pointer"
+            >
+              <Search size={15} />
+              <span className="hidden xl:inline">Search</span>
+            </button>
             <div className="flex items-center gap-2.5 p-1.5 pr-3 rounded-full bg-medical-navy/[0.04] border border-medical-border/40">
               <div className="w-9 h-9 lg:w-10 lg:h-10 rounded-full bg-medical-navy/[0.06] flex items-center justify-center shrink-0 p-1.5">
                 <img src={nabhLogo} alt="NABH Accredited" className="w-full h-full object-contain" />
@@ -224,15 +248,31 @@ const Navbar = () => {
             </div>
           </div>
 
-          {/* Mobile Menu Toggle */}
-          <button 
-            className="lg:hidden ml-auto p-2 text-medical-navy transition-colors"
-            onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-          >
-            {isMobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
-          </button>
+          {/* Mobile Search & Menu Toggle */}
+          <div className="lg:hidden ml-auto flex items-center gap-1">
+            <button
+              type="button"
+              onClick={() => setIsSearchOpen(true)}
+              aria-label="Search website"
+              className="p-2 text-medical-navy hover:text-medical-royal transition-colors"
+            >
+              <Search size={22} />
+            </button>
+            <button
+              type="button"
+              aria-label="Toggle menu"
+              className="p-2 text-medical-navy transition-colors"
+              onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+            >
+              {isMobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
+            </button>
+          </div>
         </div>
       </nav>
+
+      <Suspense fallback={null}>
+        {isSearchOpen && <SiteSearch isOpen={isSearchOpen} onClose={() => setIsSearchOpen(false)} />}
+      </Suspense>
 
       {/* Mobile Menu */}
       <AnimatePresence>
