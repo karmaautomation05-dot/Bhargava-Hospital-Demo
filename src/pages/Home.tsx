@@ -6,7 +6,7 @@ import Testimonials from '../components/home/Testimonials';
 import BlogsSection from '../components/home/BlogsSection';
 import GoogleReviews from '../components/home/GoogleReviews';
 import { motion } from 'framer-motion';
-import { Clock, Award, ArrowRight, Stethoscope, Heart, Phone, Activity, GraduationCap } from 'lucide-react';
+import { Clock, Award, ArrowRight, Stethoscope, Heart, Phone, Activity, GraduationCap, Globe, ExternalLink } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 // Import images
@@ -238,6 +238,10 @@ const Home = () => {
                 title: '24×7 Pharmacy',
                 desc: 'Fully stocked in-house pharmacy operating round the clock, ensuring timely availability of essential medicines, surgical consumables, and emergency medications.',
                 image: pharmacyImg,
+                website: {
+                  label: 'bhargavamedicos.in',
+                  url: 'https://bhargavamedicos.in',
+                },
               },
               {
                 title: 'Ambulance Service',
@@ -245,29 +249,44 @@ const Home = () => {
                 image: ambulanceImg,
               },
             ].map((item, i) => (
-              <Link
+              <div
                 key={i}
-                to="/facilities"
-                className="group block overflow-hidden rounded-[2rem] bg-white border border-[#E2E8F0] shadow-[0_10px_40px_rgba(15,23,42,0.06)] hover:shadow-[0_20px_60px_rgba(37,99,235,0.12)] transition-all duration-500"
+                className="group flex flex-col overflow-hidden rounded-[2rem] bg-white border border-[#E2E8F0] shadow-[0_10px_40px_rgba(15,23,42,0.06)] hover:shadow-[0_20px_60px_rgba(37,99,235,0.12)] transition-all duration-500"
               >
-                <div className="h-72 overflow-hidden relative">
-                  <img
-                    src={item.image}
-                    alt={item.title}
-                    loading="lazy"
-                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#0F172A]/70 via-transparent to-transparent" />
-                </div>
-                <div className="p-10">
-                  <h4 className="text-2xl font-serif font-bold text-[#0F172A] mb-4">
-                    {item.title}
-                  </h4>
-                  <p className="text-[#64748B] text-[15px] leading-relaxed">
-                    {item.desc}
-                  </p>
-                </div>
-              </Link>
+                <Link to="/facilities" className="block flex-1">
+                  <div className="h-72 overflow-hidden relative">
+                    <img
+                      src={item.image}
+                      alt={item.title}
+                      loading="lazy"
+                      className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#0F172A]/70 via-transparent to-transparent" />
+                  </div>
+                  <div className="p-10 pb-6">
+                    <h4 className="text-2xl font-serif font-bold text-[#0F172A] mb-4">
+                      {item.title}
+                    </h4>
+                    <p className="text-[#64748B] text-[15px] leading-relaxed">
+                      {item.desc}
+                    </p>
+                  </div>
+                </Link>
+                {item.website && (
+                  <div className="px-10 pb-8">
+                    <a
+                      href={item.website.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 text-sm font-semibold text-[#2563EB] hover:underline"
+                    >
+                      <Globe size={15} />
+                      <span>Visit Medical Store: {item.website.label}</span>
+                      <ExternalLink size={13} />
+                    </a>
+                  </div>
+                )}
+              </div>
             ))}
           </div>
 

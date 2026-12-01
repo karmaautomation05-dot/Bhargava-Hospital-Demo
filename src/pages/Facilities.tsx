@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { Helmet } from 'react-helmet-async';
-import { Shield, Microscope, Activity, Clock, Heart, Crosshair, Siren, CheckCircle2 } from 'lucide-react';
+import { Shield, Microscope, Activity, Clock, Heart, Crosshair, Siren, CheckCircle2, Globe, ExternalLink } from 'lucide-react';
 import ambulanceImg from '../assets/images/hospital/ambulance.png';
 import modularOtImg from '../assets/images/hospital/modular_ot.png';
 import diagnosticImg from '../assets/images/hospital/diagnostic_services.png';
@@ -71,6 +71,10 @@ const facilities = [
     description: "Fully stocked in-house pharmacy operating round the clock, ensuring timely availability of essential medicines, surgical consumables, and emergency medications. Our pharmacy is managed by qualified pharmacists.",
     icon: Clock,
     image: pharmacyImg,
+    website: {
+      label: "bhargavamedicos.in",
+      url: "https://bhargavamedicos.in"
+    },
     features: [
       "Round-the-clock medication access",
       "Wide range of surgical consumables",
@@ -205,6 +209,20 @@ const Facilities = () => {
                           </div>
                         ))}
                       </div>
+                      {facility.website && (
+                        <div className="mt-6 pt-5 border-t border-medical-border/70">
+                          <a
+                            href={facility.website.url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-medical-royal/10 hover:bg-medical-royal text-medical-royal hover:text-white font-semibold text-sm transition-all"
+                          >
+                            <Globe size={16} />
+                            <span>Visit Medical Store: {facility.website.label}</span>
+                            <ExternalLink size={14} />
+                          </a>
+                        </div>
+                      )}
                     </div>
                   </div>
                 </motion.div>

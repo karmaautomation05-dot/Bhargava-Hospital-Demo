@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { Helmet } from 'react-helmet-async';
-import { Award, GraduationCap, ShieldCheck, Heart, Stethoscope, Activity, Quote, ChevronRight, Calendar, Clock, MapPin, Star, CheckCircle2 } from 'lucide-react';
+import { Award, GraduationCap, ShieldCheck, Heart, Stethoscope, Activity, Quote, ChevronRight, Calendar, Clock, MapPin, Star, CheckCircle2, Globe, ExternalLink } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import drPriyanka from '../assets/images/doctors/dr priyanka.jpg';
 
@@ -66,6 +66,23 @@ const DoctorPriyanka = () => {
                 >
                   A renowned expert in High-Risk Pregnancy and Gynecology with over 20 years of dedicated patient care, committed to advancing women's health.
                 </motion.p>
+                <motion.div
+                  initial={{ y: 20, opacity: 0 }}
+                  animate={{ y: 0, opacity: 1 }}
+                  transition={{ delay: 0.3 }}
+                  className="mt-6 flex justify-center md:justify-start"
+                >
+                  <a
+                    href="https://medfemme.in"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-full bg-white/10 hover:bg-white/20 text-white border border-white/20 backdrop-blur-md text-sm font-semibold transition-all"
+                  >
+                    <Globe size={16} />
+                    <span>Personal Website: medfemme.in</span>
+                    <ExternalLink size={14} className="opacity-80" />
+                  </a>
+                </motion.div>
               </div>
             </div>
           </div>
@@ -205,6 +222,23 @@ const DoctorPriyanka = () => {
                       <div>
                         <p className="font-bold text-medical-navy text-sm">Emergency</p>
                         <p className="text-medical-muted text-sm">24×7 Available</p>
+                      </div>
+                    </div>
+                    <div className="flex items-center gap-4">
+                      <div className="w-11 h-11 rounded-xl bg-medical-royal/10 flex items-center justify-center text-medical-royal shrink-0">
+                        <Globe size={20} />
+                      </div>
+                      <div>
+                        <p className="font-bold text-medical-navy text-sm">Personal Website</p>
+                        <a
+                          href="https://medfemme.in"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1.5 text-medical-royal hover:underline text-sm font-semibold"
+                        >
+                          medfemme.in
+                          <ExternalLink size={13} />
+                        </a>
                       </div>
                     </div>
                   </div>
