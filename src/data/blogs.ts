@@ -12,8 +12,228 @@ import blogYoungArthritis from '../assets/images/hospital/blog_young_arthritis.p
 import blogCervicalCancer from '../assets/images/hospital/blog_cervical_cancer.png';
 import blogLongLifeKnee from '../assets/images/hospital/blog_long_life_knee.png';
 import blogBreastCancer from '../assets/images/hospital/blog_breast_cancer.png';
+import blogKneeStairs from '../assets/images/hospital/blog_knee_stairs.jpg';
 
 export const BLOGS = [
+  {
+    id: 16,
+    title: 'Why Does My Knee Hurt When I Climb Stairs?',
+    excerpt: 'Learn why knee pain happens when climbing stairs — from patellofemoral knee pain and overuse to previous injury or osteoarthritis — and when to see an orthopedic doctor.',
+    category: 'Orthopaedics',
+    author: 'Dr. Gaurav Bhargava',
+    date: 'Dec 07, 2026',
+    image: blogKneeStairs,
+    content: `
+## Quick Answer
+
+Knee pain while climbing stairs can happen when the structures around the kneecap or the knee joint are placed under increased load. Common possibilities include patellofemoral knee pain, overuse, muscle weakness, previous injury, or osteoarthritis, but stair-related pain alone cannot establish a diagnosis. Persistent, worsening, or function-limiting pain should be evaluated by an orthopedic doctor.
+
+## Why Does My Knee Hurt When I Climb Stairs?
+
+Your knee has to bend and support your body while climbing stairs, which increases the demand on the muscles and joint structures around it. Pain around the front of the knee or kneecap is particularly common with activities such as climbing or descending stairs.
+
+The pattern matters.
+
+For example, an orthopedic doctor may want to know whether your pain:
+
+- Is mainly around or behind the kneecap
+- Occurs only on stairs or also while walking
+- Is worse while going up, down, or both
+- Appeared suddenly after an injury or developed gradually
+- Comes with swelling, stiffness, clicking, locking, or giving way
+- Improves with rest but returns when activity increases
+
+These details can help narrow down what needs to be examined, but they should not be used to diagnose yourself.
+
+## What Are the Common Reasons for Knee Pain on Stairs?
+
+Knee pain on stairs has several possible causes. The most likely explanation depends on the location of pain, how it started, your activities, previous injuries, and examination findings.
+
+### Could Patellofemoral Knee Pain Cause Pain on Stairs?
+
+Yes. Patellofemoral knee pain refers to pain around or behind the kneecap and is commonly aggravated by activities that increase the load on the joint between the kneecap and thigh bone, including stairs, squatting, running, and prolonged sitting.
+
+It may be more noticeable after:
+
+- Increasing exercise suddenly
+- Starting running or another repetitive activity
+- Repeated squatting or lunging
+- Becoming less active and losing muscle conditioning
+- Repeated stair climbing
+
+Weakness or reduced function of the thigh and hip muscles can also contribute in some people.
+
+Importantly, pain around the kneecap does not automatically mean that cartilage has been damaged. The cause needs to be assessed in context.
+
+### Can Osteoarthritis Cause Knee Pain While Climbing Stairs?
+
+Yes. Knee osteoarthritis can cause pain and stiffness that become more noticeable during weight-bearing activities, including walking up or down stairs. Other symptoms can include swelling, tenderness, reduced movement, and grating or crackling sensations.
+
+Osteoarthritis becomes more common with increasing age, but stair pain alone is not enough to diagnose arthritis.
+
+A doctor may consider the overall pattern, including:
+
+- How long the symptoms have been present
+- Whether stiffness occurs after resting
+- Whether one or both knees are affected
+- Whether there is swelling
+- Whether movement has become restricted
+- Whether there has been an earlier injury
+
+### Can Overuse or a Sudden Increase in Activity Trigger Knee Pain?
+
+Yes. A sudden change in activity can increase the load placed on the knee before the muscles and surrounding tissues have adapted. This can happen after starting a new exercise routine, increasing workout intensity, or suddenly doing much more walking or stair climbing.
+
+This does not necessarily mean there is a serious structural injury.
+
+However, repeatedly pushing through worsening pain is not a good strategy. Activity may need to be temporarily adjusted and then increased gradually as symptoms allow.
+
+### Could an Old Knee Injury Be Responsible?
+
+Yes. Previous sprains, strains, twisting injuries, ligament problems, meniscus injuries, or other trauma can contribute to later knee symptoms.
+
+If your pain began after a fall, sports injury, road accident, twisting movement, or another significant event, mention the incident during your consultation—even if the injury happened some time ago.
+
+That history can be clinically useful.
+
+## Why Can the Location of the Pain Matter?
+
+The location of knee pain can provide clues, although it cannot confirm the diagnosis by itself.
+
+| Where you feel the pain | What a doctor may consider |
+| --- | --- |
+| Around or behind the kneecap | Patellofemoral knee pain and other causes of anterior knee pain |
+| Along the joint line | Meniscus or other joint-related problems may be considered |
+| Around the knee with stiffness and swelling | Osteoarthritis or another joint condition may be considered |
+| Pain following a twisting injury | Ligament, meniscus, or other soft-tissue injury may need assessment |
+
+This is a guide, not a diagnostic chart. Several knee conditions can produce overlapping symptoms.
+
+## When Should You Worry About Knee Pain on Stairs?
+
+Mild pain that occurs after an increase in activity and settles with appropriate activity modification may not require emergency care. Pain that persists, repeatedly returns, or starts interfering with normal activities deserves medical evaluation.
+
+Pay particular attention if you develop:
+
+- Severe or rapidly worsening pain
+- Significant swelling
+- Inability to put weight on the leg
+- Inability to move or straighten the knee
+- A knee that locks or repeatedly gives way
+- A visible change in the shape of the knee
+- Significant pain after a fall, collision, or other injury
+- Redness and heat around the knee together with fever or feeling unwell
+
+These symptoms can require prompt medical assessment.
+
+A hot, swollen knee accompanied by fever is particularly important because infection is one of the conditions that needs urgent medical attention.
+
+## What Should You Do If Climbing Stairs Causes Knee Pain?
+
+If stairs clearly aggravate your symptoms, temporarily reducing activities that provoke significant pain is reasonable, but complete inactivity is usually not the goal.
+
+You can consider:
+
+- Reduce repetitive stair climbing for a short period if it repeatedly worsens your symptoms.
+- Avoid suddenly increasing exercise intensity.
+- Use a handrail if the knee feels uncomfortable or unstable.
+- Keep the knee gently moving rather than remaining completely inactive.
+- Return to more demanding activity gradually.
+- Arrange an orthopedic assessment if the problem persists or keeps coming back.
+
+For some forms of anterior or patellofemoral knee pain, structured strengthening and rehabilitation can be useful. The appropriate exercises, however, depend on the individual and should not be selected solely from an online article.
+
+## What Should You Avoid Doing?
+
+| Do | Don't |
+| --- | --- |
+| Reduce activities that clearly aggravate pain | Don't repeatedly push through worsening pain |
+| Increase activity gradually | Don't suddenly return to intense exercise |
+| Use support such as a handrail when needed | Don't ignore repeated instability or giving-way episodes |
+| Seek assessment for persistent symptoms | Don't assume stair pain automatically means arthritis |
+| Follow an individualized exercise plan when advised | Don't start aggressive knee exercises without considering the cause |
+
+## How May an Orthopedic Doctor Evaluate Knee Pain on Stairs?
+
+An orthopedic evaluation generally begins with your medical history and a physical examination. Imaging is considered when the clinical findings indicate that it may be useful; not every person with stair-related knee pain needs an X-ray or scan.
+
+During an evaluation, the doctor may ask about:
+
+- When the pain started
+- Whether it followed an injury
+- Whether going up or down stairs is more painful
+- The exact location of the pain
+- Swelling or stiffness
+- Clicking, catching, locking, or giving way
+- Your normal activity and exercise levels
+- Previous knee problems or treatment
+
+The knee may then be assessed for movement, tenderness, swelling, stability, muscle function, and other relevant findings.
+
+The aim is not simply to label the pain. It is to understand why the knee is hurting and what level of treatment is appropriate.
+
+## Doctor's Note
+
+For patients presenting with knee pain during a specific activity such as stair climbing, the activity itself is useful clinical information. The question is not simply “Does your knee hurt?” but “When does it hurt, where does it hurt, and what happens around the episode?”
+
+At Bhargava Medical & Trauma Centre, Dr. Gaurav Bhargava's orthopedic evaluation can be approached in that broader context. Persistent stair-related pain should not automatically be assumed to be arthritis, an injury, or a condition requiring surgery. The underlying cause needs to be assessed individually.
+
+## When Should You See an Orthopedic Doctor?
+
+You should consider an orthopedic consultation if your knee pain persists, repeatedly returns, interferes with daily activities, or is accompanied by swelling, locking, instability, restricted movement, or a previous injury.
+
+An orthopedic doctor can help determine whether the symptoms are more consistent with an activity-related problem, joint degeneration, an old injury, or another condition requiring further evaluation.
+
+For patients looking for an orthopedic doctor in Kanpur, Bhargava Medical & Trauma Centre (BMTC) provides orthopedic and trauma-focused medical care under Dr. Gaurav Bhargava.
+
+Patients from Kidwai Nagar and nearby parts of Kanpur, including Ramadevi, Barra, Swaroop Nagar, Kalyanpur, and Kakadeo, may seek professional assessment when knee symptoms begin affecting everyday activities.
+
+The goal should be appropriate evaluation—not simply finding a label for the pain.
+
+## Frequently Asked Questions
+
+### Why does my knee hurt only when I climb stairs?
+
+Knee pain that occurs mainly on stairs can be associated with increased loading of the kneecap and knee joint. Patellofemoral knee pain, overuse, osteoarthritis, and previous injury are among the possibilities, but symptoms alone cannot establish the exact cause.
+
+### Does knee pain while climbing stairs mean I have arthritis?
+
+No. Osteoarthritis can cause pain during activities such as climbing stairs, but stair-related knee pain can also occur with patellofemoral pain, overuse, or previous injury. An examination is needed before attributing the symptom to arthritis.
+
+### Why does the front of my knee hurt on stairs?
+
+Pain at the front of the knee, particularly around or behind the kneecap, can occur with patellofemoral knee pain. Stairs, squatting, running, and prolonged sitting can aggravate this type of pain.
+
+### Should I stop climbing stairs if my knee hurts?
+
+If climbing stairs clearly increases your pain, temporarily reducing repetitive stair climbing may help. However, complete inactivity is not generally the goal, and activity should usually be modified and gradually resumed according to symptoms and professional advice.
+
+### When should I see an orthopedic doctor for knee pain?
+
+See an orthopedic doctor when knee pain persists, keeps returning, affects normal activities, or is associated with swelling, locking, giving way, restricted movement, or previous injury. Severe pain, inability to bear weight, significant swelling or deformity, or a hot swollen knee with fever requires prompt medical attention.
+
+### Can knee pain on stairs improve without surgery?
+
+Some causes of knee pain can improve with activity modification, rehabilitation, strengthening, and other non-surgical measures. Whether surgery is necessary depends on the underlying condition and individual examination findings.
+
+### Is clicking in the knee always a sign of damage?
+
+No. Clicking or grinding can occur with several knee conditions and does not by itself prove that the knee has been damaged. Clicking accompanied by pain, locking, swelling, or instability deserves clinical assessment.
+
+## Quick Takeaways
+
+- Knee pain on stairs does not automatically mean arthritis.
+- Pain around the kneecap can occur when the patellofemoral joint is placed under increased load.
+- Sudden increases in exercise or stair climbing can aggravate knee symptoms.
+- Previous injuries can contribute to persistent or activity-related knee pain.
+- Severe pain, major swelling, inability to bear weight, locking, significant injury, or fever with a hot swollen knee require prompt medical attention.
+- Persistent or recurring symptoms should be assessed by an orthopedic professional rather than self-diagnosed.
+
+## Medical Disclaimer
+
+This article is intended for general educational purposes only. It does not provide an individual diagnosis or replace examination, diagnosis, or treatment from a qualified healthcare professional. If your knee pain is severe, persistent, worsening, or affecting your ability to walk or perform normal activities, seek appropriate medical advice.
+    `
+  },
   {
     id: 1,
     title: 'Slip Disc vs. Muscle Spasm — How Doctors Tell the Difference',
