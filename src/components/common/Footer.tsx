@@ -148,10 +148,24 @@ const Footer = () => {
           />
         </div>
 
-        <div className="pt-10 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
-          <p className="text-white/30 text-xs tracking-widest uppercase font-bold">
-            © {new Date().getFullYear()} BHARGAVA MEDICAL & TRAUMA CENTRE. ALL RIGHTS RESERVED.
-          </p>
+        <div className="pt-10 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6 text-center md:text-left">
+          <div className="flex flex-col gap-2">
+            <p className="text-white/30 text-xs tracking-widest uppercase font-bold">
+              © {new Date().getFullYear()} BHARGAVA MEDICAL &amp; TRAUMA CENTRE. ALL RIGHTS RESERVED.
+            </p>
+            <p className="text-white/40 text-xs tracking-wider font-medium">
+              This website is made and managed by{' '}
+              <a
+                href="https://karmait.in"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-white/70 hover:text-white underline underline-offset-4 decoration-white/30 hover:decoration-white transition-colors font-semibold"
+              >
+                Karma Automation
+              </a>
+              .
+            </p>
+          </div>
           <div className="flex gap-8 text-[11px] uppercase tracking-[0.2em] font-bold text-white/30">
             <Link to="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</Link>
             <Link to="/terms-of-service" className="hover:text-white transition-colors">Terms of Service</Link>
